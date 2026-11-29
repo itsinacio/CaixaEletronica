@@ -1,0 +1,33 @@
+# Binários e executáveis compilados
+caixa_eletronico
+*.exe
+*.out
+*.app
+
+# Arquivos objeto e bibliotecas intermediárias
+*.o
+*.obj
+*.so
+*.a
+*.dylib
+
+# Diretórios de build
+build/
+bin/
+
+# Arquivos de depuração e símbolos
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Configurações de IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
