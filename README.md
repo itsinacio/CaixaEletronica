@@ -1,5 +1,8 @@
 # Sistema de Caixa Eletrônico em C++ (Programação Orientada a Objetos)
 
+**Nome do aluno:** Inácio Rodrigues Gonçalves
+**Turma:** 2° Semestre de B.C.C
+
 Este projeto consiste na implementação completa de um sistema de **Caixa Eletrônico Bancário** desenvolvido em C++, aplicando os pilares da **Programação Orientada a Objetos (POO)**: classes abstratas, herança, polimorfismo, encapsulamento e gerenciamento de memória.
 
 ---
